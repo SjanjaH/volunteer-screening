@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Інструменти відбору волонтерів</title>
+<meta name="claude:search" content="Інтерактивний довідник українською про відбір волонтерів: 11 інструментів і 9 готових комбінацій. Три вкладки: типові інструменти, унікальні інструменти, комбінування. Картки відкривають опис, покрокову інструкцію з позначками та приклади. Жовті, блакитні й чорні геометричні блоки. Volunteer selection toolkit, guide, checklist.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--y:#fddb25;--b:#6495f0;--k:#000;--bg:light-dark(#f4f4f4,#1e1e1f);--card:light-dark(#fff,#2b2b2d);--ink:light-dark(#000,#f6f6f6);--soft:light-dark(#4a4a4a,#c4c4c4);--line:light-dark(#000,#f6f6f6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Montserrat,Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,2.4vw,28px)}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+h1,.big{font-weight:500;text-transform:uppercase;line-height:1.12}
+button{font:inherit;color:inherit;background:none;border:0;border-radius:0;padding:0;text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.y{background:var(--y);color:#000}.b{background:var(--b);color:#000}.k{background:var(--k);color:#fff}
+.go{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;border-bottom:2px solid;padding-bottom:7px;font-weight:600;line-height:1.25}
+.go svg{flex:none;width:20px;height:20px}
+.btn{min-height:46px;padding:10px 18px;border:2px solid #000;background:var(--y);color:#000;font-weight:700;font-size:15px}
+.btn:hover{background:#000;color:var(--y);border-color:var(--y)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{margin-top:clamp(12px,2vw,24px);display:grid;grid-template-columns:1.35fr 1fr;overflow:hidden}
+.hero>div{padding:clamp(20px,3.4vw,44px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+h1{font-size:clamp(27px,4.3vw,50px)}
+.hero p{font-size:clamp(16px,1.6vw,18px);max-width:34em}
+.hero>svg{width:100%;height:100%;min-height:270px;display:block}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.hero>svg{height:120px;min-height:0;order:-1}}
+</style>
+<header class="wrap">
+  <div class="hero y">
+    <div>
+      <h1>Інструменти відбору волонтерів</h1>
+      <p>Одинадцять способів познайомитися з майбутніми волонтерами та волонтерками і дев’ять готових комбінацій під різні завдання. Відкрийте картку, щоб побачити опис, інструкцію та приклади.</p>
+    </div>
+    <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="400" height="300" fill="#000"/>
+      <path d="M0 0h200v300H0z" fill="#6495f0"/>
+      <path d="M100 224 41 165a42 42 0 0 1 59-59 42 42 0 0 1 59 59z" fill="#fddb25"/>
+      <path d="M200 0h100a100 100 0 0 1-100 100z" fill="#fddb25"/>
+      <path d="M400 0v100a100 100 0 0 1-100-100z" fill="#6495f0"/>
+      <circle cx="300" cy="150" r="46" fill="#fff"/>
+      <path d="M200 300V200a100 100 0 0 1 100 100z" fill="#6495f0"/>
+      <path d="M400 300H300a100 100 0 0 1 100-100z" fill="#fddb25"/>
+    </svg>
+  </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding-block:12px;margin-top:4px}
+.tabs{display:flex;border:2px solid var(--line)}
+.tabs button{flex:1 1 auto;min-height:56px;padding:8px 18px;font-weight:600;font-size:clamp(13px,1.7vw,18px);line-height:1.2;background:var(--card);color:var(--ink)}
+.tabs button+button{border-left:2px solid var(--line)}
+.tabs button:hover{text-decoration:underline;text-underline-offset:4px}
+.tabs [aria-selected=true]{color:#000;background:var(--y)}
+.tabs button:nth-child(2)[aria-selected=true]{background:var(--b)}
+.tabs button:nth-child(3)[aria-selected=true]{background:#000;color:#fff}
+@media(max-width:640px){.tabs button{padding:8px 5px;text-align:center;min-width:min-content}}
+</style>
+<div class="bar"><div class="wrap"><div class="tabs" role="tablist" aria-label="Розділи">
+  <button role="tab" id="t-typovi" aria-controls="p-typovi">Типові інструменти</button>
+  <button role="tab" id="t-unikalni" aria-controls="p-unikalni">Унікальні інструменти</button>
+  <button role="tab" id="t-kombinuvannia" aria-controls="p-kombinuvannia">Комбінування інструментів</button>
+</div></div></div>
+
+<style>
+.lead{margin:8px 0 18px;max-width:44em;color:var(--soft)}
+.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.8vw,24px)}
+.tile{grid-column:span 2;display:flex;flex-direction:column;padding:clamp(16px,1.8vw,24px);width:100%}
+.five .tile:nth-child(-n+2){grid-column:span 3}
+.tile>svg{height:clamp(130px,16vw,190px);width:100%;margin-bottom:20px;transition:transform .25s}
+.tile:hover>svg{transform:scale(1.06)}
+.tile .t{flex:1;display:flex;flex-direction:column;justify-content:flex-end}
+.tile .go{font-size:clamp(17px,1.7vw,21px)}
+.tile small{font-size:15px;line-height:1.4;margin-top:10px;min-height:2.8em}
+.done{font-weight:600;font-size:14px;margin-top:8px}
+@media(max-width:760px){
+.tiles{grid-template-columns:1fr}.tile,.five .tile:nth-child(-n+2){grid-column:auto;flex-direction:row;align-items:center;gap:16px}
+.tile>svg{width:84px;height:84px;flex:none;margin:0}.tile .t{justify-content:center}.tile small{min-height:0}
+}
+</style>
+<main class="wrap">
+  <section role="tabpanel" id="p-typovi" aria-labelledby="t-typovi">
+    <p class="lead">Базові способи відбору, які підходять більшості організацій та ініціатив.</p>
+    <div class="tiles five" id="g-typovi"></div>
+  </section>
+  <section role="tabpanel" id="p-unikalni" aria-labelledby="t-unikalni" hidden>
+    <p class="lead">Інструменти для складних, відповідальних або вузькопрофільних ролей.</p>
+    <div class="tiles" id="g-unikalni"></div>
+  </section>
+
+<style>
+.mix{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:repeat(9,auto) 1fr;column-gap:24px;align-items:start}
+.need{grid-column:1;width:100%;min-height:56px;padding:12px 14px;border-bottom:2px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;line-height:1.25}
+.need:hover{background:var(--card)}
+.need[aria-expanded=true]{background:var(--y);color:#000;border-color:#000}
+.need svg{width:20px;height:20px;flex:none;transition:transform .2s}
+.need[aria-expanded=true] svg{transform:rotate(45deg)}
+#out{grid-column:2;grid-row:1/span 10;background:var(--card);padding:clamp(16px,2.2vw,28px)}
+#out h2{font-size:clamp(20px,2.3vw,28px);margin-bottom:18px}
+.step{display:flex;align-items:center;gap:16px;width:100%;padding:14px 16px}
+.step>svg{width:64px;height:64px;flex:none}.step>div{flex:1}
+.step small{display:block;font-size:14px;line-height:1.4;margin-top:7px}
+.plus{height:30px;display:grid;place-items:center;font-size:26px;font-weight:600;line-height:1}
+#out .btn{margin-top:20px;width:100%;text-align:center}
+@media(max-width:760px){.mix{display:block}#out h2{display:none}#out{padding:16px 12px 20px;border-bottom:2px solid var(--line)}.need{padding-inline:10px}}
+</style>
+  <section role="tabpanel" id="p-kombinuvannia" aria-labelledby="t-kombinuvannia" hidden>
+    <p class="lead">Оберіть, для чого шукаєте волонтерів, і отримайте послідовність інструментів. Натисніть на крок, щоб відкрити його інструкцію.</p>
+    <div class="mix" id="mix"></div>
+  </section>
+</main>
+
+<style>
+footer{margin-top:clamp(28px,4vw,56px);background:#000;color:#fff}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:20px;font-size:14px}
+footer p{max-width:44em}footer a{color:var(--y);font-weight:600;text-underline-offset:4px;display:inline-block;padding-block:4px}
+#pat{width:240px;flex:none;overflow:visible}
+#bird{cursor:pointer;transition:transform 1.6s cubic-bezier(.4,0,.3,1),opacity 1.6s}
+#bird.fly{transform:translate(-160px,-420px) rotate(-14deg) scale(1.7);opacity:0}
+#toast{position:fixed;left:50%;bottom:22px;translate:-50% 0;background:var(--y);color:#000;border:2px solid #000;padding:12px 18px;font-weight:600;font-size:15px;z-index:20;width:max-content;max-width:calc(100vw - 32px)}
+@media(max-width:560px){#pat{width:140px}}
+</style>
+<footer><div class="wrap">
+  <p>Інтерактивну сторінку створено Ксенією Ємшиною-Гоцко, <a href="https://learnlab.digital" target="_blank" rel="noopener">learnlab.digital</a>, в рамках тренінгу «Залучення та координація волонтерів».</p>
+  <svg id="pat" viewBox="0 0 240 60" aria-hidden="true">
+    <path d="M0 0h60a60 60 0 0 1-60 60z" fill="#fddb25"/><path d="M120 60H60a60 60 0 0 1 60-60z" fill="#6495f0"/>
+    <g id="bird"><path d="M120 0h60v60a60 60 0 0 1-60-60z" fill="#fddb25"/><circle cx="166" cy="15" r="3.6" fill="#000"/><path d="M180 6l15 9-15 9z" fill="#6495f0"/><path d="M134 8h30a30 30 0 0 1-30 30z" fill="#6495f0"/></g>
+    <circle cx="219" cy="38" r="21" fill="#fff"/>
+  </svg>
+</div></footer>
+<div id="toast" role="status" hidden></div>
+
+<style>
+dialog{border:0;padding:0;margin:auto;width:min(860px,calc(100vw - 32px));max-height:min(92dvh,900px);background:var(--card);color:var(--ink);overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#000a}
+.top{display:flex;align-items:center;gap:clamp(12px,3vw,28px);padding:clamp(14px,2.6vw,26px)}
+.top>svg{width:clamp(64px,15vw,128px);height:clamp(64px,15vw,128px);flex:none}
+.top h2{flex:1;font-size:clamp(19px,3.3vw,32px);overflow-wrap:break-word}
+#x{align-self:flex-start;width:44px;height:44px;border:2px solid;display:grid;place-items:center;flex:none}
+#x svg{width:20px;height:20px}
+#body{overflow-y:auto;overscroll-behavior:contain;flex:1;padding:clamp(16px,2.6vw,28px);display:grid;gap:24px}
+#body h3{font-size:18px;font-weight:700;margin-bottom:8px}
+.desc{font-size:clamp(17px,2vw,20px);font-weight:500;line-height:1.4}
+.two{display:grid;grid-template-columns:1.25fr 1fr;gap:28px}
+.col{display:grid;gap:24px;align-content:start}
+#body label{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 28%,transparent);cursor:pointer;min-height:46px;align-items:flex-start;line-height:1.4}
+#body input{appearance:none;width:24px;height:24px;border:2px solid var(--line);margin:0;flex:none;display:grid;place-items:center;cursor:pointer}
+#body input:checked{background:var(--y);border-color:#000}
+#body input:checked::before{content:"";width:12px;height:6px;border:solid #000;border-width:0 0 3px 3px;rotate:-45deg;translate:0 -2px}
+#body input:checked+span{color:var(--soft)}
+.prog{height:8px;background:color-mix(in srgb,var(--ink) 16%,transparent);margin:6px 0}.prog i{display:block;height:100%;background:var(--b);transition:width .25s}
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.hd span{font-size:14px;color:var(--soft)}
+.ul li{padding:5px 0 5px 24px;position:relative;line-height:1.4}
+.ul li::before{content:"";position:absolute;left:0;top:10px;width:12px;height:12px;border-radius:50%;background:var(--b)}
+.lk{display:block;min-height:44px;padding:9px 0;text-decoration:underline;text-underline-offset:4px;font-weight:500;line-height:1.35}
+.lk:hover{text-decoration-thickness:3px}
+.nav{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--line)}
+.nav button{padding:10px 14px;min-height:56px;font-size:14px;font-weight:600;line-height:1.25;display:flex;align-items:center;gap:10px}
+.nav button+button{border-left:2px solid var(--line);justify-content:flex-end;text-align:right}
+.nav button:hover{background:var(--y);color:#000}
+.nav svg{width:18px;height:18px;flex:none}
+@media(max-width:640px){dialog{width:100vw;max-width:none;height:100dvh;max-height:none;margin:0}.two{grid-template-columns:1fr;gap:24px}}
+</style>
+<dialog id="dlg" aria-labelledby="dt">
+  <div class="top" id="top"><span id="art" hidden></span><h2 class="big" id="dt"></h2><button id="x" aria-label="Закрити"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="2.4"><path d="M2 2l16 16M18 2 2 18"/></svg></button></div>
+  <div id="body" tabindex="-1"></div>
+  <div class="nav"><button id="prev"></button><button id="next"></button></div>
+</dialog>
+
+<script>
+{
+const Y='#fddb25',B='#6495f0',K='#000',W='#fff';
+const heart=(x,y,s,f)=>`<path transform="translate(${x} ${y}) scale(${s})" d="M0 40-29.500 10.500A21 21 0 0 1 0-19 21 21 0 0 1 29.500 10.500z" fill="${f}"/>`;
+const T=[
+{id:'anketa',g:'typovi',c:'y',n:'Реєстраційна анкета',d:'Базовий документ для збору первинної інформації',
+ i:['Створіть короткий список обов’язкових питань','Включіть блоки: особиста інформація, мотивація, досвід, очікування','Включіть питання про доступність та часові можливості','Додайте згоду на обробку персональних даних'],
+ w:['Перший етап будь-якого відбору'],e:['Масові заходи','Короткострокові проєкти','Онлайн-волонтерство','Регулярні набори волонтерів','Екологічні акції'],
+ a:`<path d="M22 6h54l22 22v86H22z" fill="${K}"/><path d="M76 6v22h22z" fill="${B}"/><path d="M36 82h48v7H36zM36 97h32v7H36z" fill="${W}"/>${heart(58,48,.62,Y)}`},
+{id:'indyvidualna-spivbesida',g:'typovi',c:'b',n:'Індивідуальна співбесіда',d:'Особиста зустріч для глибшого знайомства',
+ i:['Підготуйте структуру розмови та список запитань','Створіть комфортну атмосферу для розмови','Задавайте відкриті питання','Ведіть нотатки під час бесіди','Залиште час на запитання кандидата','Підготуйте список стандартних питань'],
+ w:['Довгострокові проєкти','Робота з вразливими групами'],e:['Менторські програми','Довгострокові соціальні проєкти','Координаторські позиції','Спеціалізоване волонтерство (наприклад, робота з дітьми)'],
+ a:`<path d="M8 82V46a36 36 0 1 1 36 36z" fill="${Y}"/><path d="M112 114V78a36 36 0 1 0-36 36z" fill="${K}"/><circle cx="62" cy="78" r="5" fill="${W}"/><circle cx="77" cy="78" r="5" fill="${W}"/><circle cx="92" cy="78" r="5" fill="${W}"/>`},
+{id:'hrupova-spivbesida',g:'typovi',c:'k',n:'Групова співбесіда',d:'Зустріч з кількома кандидатами одночасно',
+ i:['Підготуйте групові завдання та кейси','Створіть чек-лист для оцінки взаємодії','Організуйте простір для групової роботи','Підготуйте матеріали для завдань','Підготуйте спостерігачів','Проведіть дебрифінг із оцінювачами щодо відбору'],
+ w:['Набір команди для спільного проєкту'],e:['Набір команди для фестивалів','Волонтерство на масових подіях','Проєкти з командною роботою','Молодіжні табори','Спортивні заходи'],
+ a:`<circle cx="30" cy="34" r="15" fill="${B}"/><path d="M2 88a28 34 0 0 1 56 0z" fill="${B}"/><circle cx="90" cy="34" r="15" fill="${W}"/><path d="M62 88a28 34 0 0 1 56 0z" fill="${W}"/><circle cx="60" cy="52" r="18" fill="${Y}"/><path d="M24 114a36 40 0 0 1 72 0z" fill="${Y}"/>`},
+{id:'skryninh-sotsmerezh',g:'typovi',c:'b',n:'Скринінг соцмереж',d:'Аналіз публічної інформації про кандидата',
+ i:['Складіть список ключових моментів для перевірки','Перевірте основні соціальні мережі','Зверніть увагу на активність та коментарі','Оцініть стиль комунікації','Перевірте участь у релевантних групах/подіях','Оцініть загальну репутацію','Зафіксуйте потенційні «червоні прапорці»'],
+ w:['На етапі первинного скринінгу'],e:['PR-волонтерство','Представницькі функції','Публічні заходи','Амбасадорство'],
+ a:`<path d="m74 84 12-12 30 30-12 12z" fill="${K}"/><circle cx="52" cy="50" r="44" fill="${K}"/><circle cx="52" cy="50" r="32" fill="${W}"/>${heart(52,44,.6,Y)}`},
+{id:'tekhnichne-zavdannia',g:'typovi',c:'y',n:'Технічне завдання',d:'Практичне завдання для перевірки навичок та мотивації',
+ i:['Розробіть чітке технічне завдання','Встановіть реалістичні дедлайни','Опишіть критерії успішного виконання','Підготуйте інструкцію та матеріали','Забезпечте канал для запитань','Підготуйте форму оцінювання'],
+ w:['Перед фінальним етапом відбору','Коли важливі конкретні навички','При відборі на дистанційне волонтерство'],e:['Відбір експертів','Переклади','Дизайн матеріалів','Аналітична робота'],
+ a:`<path d="M8 112V22l90 90z" fill="${K}"/><path d="M26 94V64l30 30z" fill="${Y}"/><path d="m50 40 40-34 22 24-40 34-26 6z" fill="${B}"/><path d="m50 40-4 30 26-6z" fill="${W}"/>`},
+{id:'probnyi-den',g:'unikalni',c:'b',n:'Пробний день',d:'Повний день волонтерства під наглядом',
+ i:['Створіть детальний план дня','Підготуйте робоче місце','Призначте наставника','Розробіть форму оцінювання','Проведіть фінальну рефлексію'],
+ w:['Складні або відповідальні ролі'],e:['Робота в притулках','Робота у кризових центрах','Реабілітаційні центри','Соціальні їдальні'],
+ a:`<path d="M20 76a40 40 0 0 1 80 0z" fill="${Y}"/><path d="M56 6h8v20h-8zM8 26l6-6 14 14-6 6zM112 26l-6-6-14 14 6 6z" fill="${Y}"/><path d="M4 76h112v38H4z" fill="${K}"/><path d="M40 86h40v6H40zM48 100h24v6H48z" fill="${Y}"/>`},
+{id:'rekomendatsiini-lysty',g:'unikalni',c:'y',n:'Рекомендаційні листи',d:'Відгуки від попередніх організацій/керівників',
+ i:['Створіть шаблон рекомендаційного листа','Встановіть термін подання рекомендацій','Зв’яжіться з рекомендодавцями','Перевірте достовірність інформації'],
+ w:['Професійне волонтерство'],e:['Про-боно послуги','Вузькоспеціалізоване волонтерство','Міжнародне волонтерство','Керівні волонтерські позиції','Робота з фінансами'],
+ a:`<path d="M6 26h108v76H6z" fill="${K}"/><path d="M6 26h108L60 76z" fill="${B}"/>${heart(60,62,.62,W)}`},
+{id:'psykholohichne-testuvannia',g:'unikalni',c:'k',n:'Психологічне тестування',d:'Спеціалізовані тести для оцінки особистості',
+ i:['Оберіть валідні методики','Залучіть фахівця для інтерпретації','Поясніть мету тестування','Підготуйте інформовану згоду','Створіть комфортні умови','Надайте конструктивний зворотний зв’язок'],
+ w:['Робота з травмованими людьми'],e:['Кризове консультування','Психологічна підтримка','Гарячі лінії','Хоспіси'],
+ a:`<path d="M30 114V90A46 46 0 1 1 104 52l10 22h-12v18H78v22z" fill="${Y}"/><path d="M58 52V22a30 30 0 0 1 30 30z" fill="${B}"/><path d="M58 52v30a30 30 0 0 1-30-30z" fill="${B}"/><path d="M58 52H28a30 30 0 0 1 30-30z" fill="${K}"/><path d="M58 52h30a30 30 0 0 1-30 30z" fill="${W}"/>`},
+{id:'keis-testuvannia',g:'unikalni',c:'y',n:'Кейс-тестування',d:'Розв’язання практичних завдань',
+ i:['Створіть банк реальних кейсів','Розробіть критерії оцінювання','Встановіть часові рамки','Підготуйте допоміжні матеріали','Забезпечте зворотний зв’язок'],
+ w:['Специфічні навички'],e:['Переклади','ІТ-волонтерство','Юридична допомога','Проєктний менеджмент','Консультування'],
+ a:`<path d="M8 8h50v18a12 12 0 1 1 0 20v12H8z" fill="${K}"/><path d="M8 62h12a12 12 0 1 0 20 0h18v50H8z" fill="${B}"/><path d="M62 62h50v50H62V96a12 12 0 1 0 0-18z" fill="${K}"/><path d="M76 6h42v42H76z" transform="rotate(14 97 27)" fill="${W}"/>`},
+{id:'portfolio-proiektiv',g:'unikalni',c:'k',n:'Портфоліо проєктів',d:'Збірка попередніх досягнень та досвіду',
+ i:['Визначте формат подання','Створіть критерії оцінки','Перевірте автентичність робіт','Оцініть релевантність досвіду','Проаналізуйте результати'],
+ w:['Креативні проєкти'],e:['Дизайн','Фото / відео зйомка','SMM-проєкти','Архітектурні проєкти','Веб-розробка','Мистецькі ініціативи'],
+ a:`<path d="M34 6h80v72H34z" fill="${B}"/><path d="M20 22h80v72H20z" fill="${W}"/><path d="M6 38h80v76H6z" fill="${Y}"/><path d="M6 114V84l24-24 54 54z" fill="${K}"/><circle cx="66" cy="60" r="11" fill="${B}"/>`},
+{id:'symuliatsiina-spivbesida',g:'unikalni',c:'b',n:'Симуляційна групова гра',d:'Моделювання реальних ситуацій з імітацією робочого процесу',
+ i:['Створіть 2–3 реалістичні сценарії','Підготуйте скрипти для імітації складних ситуацій','Розробіть чек-лист для оцінки реакцій','Підготуйте простір','Залучіть спостерігачів та проінструктуйте їх','Підготуйте форму для фіксації спостережень','Проведіть дебрифінг'],
+ w:['Відбір на складні волонтерські позиції','Робота в стресових умовах','Позиції з високою відповідальністю','Необхідність оцінити поведінкові патерни'],e:['Відбір координаторів волонтерів','Волонтерство у кризових ситуаціях','Робота з конфліктними ситуаціями','Екстренні служби'],
+ a:`<path d="M46 40h68v36a34 34 0 0 1-68 0z" fill="${K}"/><path d="M4 8h68v38a34 34 0 0 1-68 0z" fill="${Y}"/><path d="M16 30a9 9 0 0 1 18 0zM42 30a9 9 0 0 1 18 0zM20 48h36a18 18 0 0 1-36 0z" fill="${K}"/><path d="M80 62a8 8 0 0 1 16 0zM76 94a14 14 0 0 1 28 0z" fill="${W}"/>`}
+];
+const [AN,IN,GR,SO,TZ,DE,RE,PS,KE,PO,SI]=T.map(t=>t.id);
+const TI={id:IN,n:'Індивідуальна співбесіда з технічним експертом',d:'Особиста зустріч для глибшого знайомства'};
+const C=[
+['prosti-proiekty','Для простих короткострокових проєктів',[AN,SO]],
+['vrazlyvi-hrupy','Для роботи з вразливими групами',[AN,IN,PS,DE]],
+['ekspertne','Для експертного волонтерства',[AN,PO,RE,IN]],
+['masovi-zakhody','Для масових заходів',[AN,GR]],
+['dovhostrokovi','Для довгострокових проєктів',[AN,SO,IN,DE]],
+['kryzove','Для кризового волонтерства',[AN,SI,PS]],
+['koordynatorski','Для координаторських позицій',[AN,SI,IN]],
+['tekhnichni-roli','Для технічних волонтерських ролей',[AN,TZ,PO,TI]],
+['komunikatsiini','Для комунікаційних ролей',[AN,SI,SO]]
+];
+const $=i=>document.getElementById(i),by=id=>T.find(t=>t.id===id),tabs=['typovi','unikalni','kombinuvannia'];
+const art=t=>`<svg viewBox="0 0 120 120" aria-hidden="true">${t.a}</svg>`;
+const arr='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M2 18 18 2M4 2h14v14"/></svg>';
+const side=l=>`<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="${l?'M18 10H3M9 3l-7 7 7 7':'M2 10h15M11 3l7 7-7 7'}"/></svg>`;
+let ticks={};try{ticks=JSON.parse(localStorage.getItem('vidbir-ticks'))||{}}catch(e){}
+const cnt=t=>(ticks[t.id]||[]).filter(n=>n<t.i.length).length;
+let tab='typovi',combo=C[0][0],opener=null,timer;
+
+function tiles(){for(const g of tabs.slice(0,2))$('g-'+g).innerHTML=T.filter(t=>t.g===g).map(t=>`<button class="tile ${t.c}" data-go="${t.id}">${art(t)}<span class="t"><span class="go">${t.n}${arr}</span><small>${t.d}</small>${cnt(t)?`<span class="done">Виконано ${cnt(t)} з ${t.i.length}</span>`:''}</span></button>`).join('')}
+
+function mix(){
+  const m=$('mix');
+  m.innerHTML=C.map(c=>`<button class="need" data-combo="${c[0]}" aria-expanded="${c[0]===combo}">${c[1]}<svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M10 2v16M2 10h16"/></svg></button>`).join('');
+  const c=C.find(c=>c[0]===combo);if(!c)return;
+  const o=document.createElement('div');o.id='out';
+  o.innerHTML=`<h2 class="big">${c[1]}</h2>`+c[2].map(s=>{const t=by(s.id||s);return `<button class="step ${t.c}" data-go="${t.id}">${art(t)}<div><span class="go">${s.n||t.n}${arr}</span><small>${s.d&&s.id?s.d:t.d}</small></div></button>`}).join('<div class="plus" aria-hidden="true">+</div>')+`<button class="btn" id="copy">Скопіювати план відбору</button>`;
+  m.querySelector('[aria-expanded=true]').after(o);
+}
+function show(name){
+  tab=name;
+  for(const t of tabs){const on=t===name,b=$('t-'+t);b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;$('p-'+t).hidden=!on}
+}
+function prog(t){$('pt').textContent=`Виконано ${cnt(t)} з ${t.i.length}`;$('pb').style.width=cnt(t)/t.i.length*100+'%'}
+function card(t){
+  $('top').className='top '+t.c;$('top').querySelector('svg:not(#x svg)')?.remove();
+  $('dt').insertAdjacentHTML('beforebegin',art(t));$('dt').textContent=t.n;
+  const li=a=>`<ul class="ul">${a.map(x=>`<li>${x}</li>`).join('')}</ul>`,cs=C.filter(c=>c[2].some(s=>(s.id||s)===t.id));
+  $('body').innerHTML=`<p class="desc">${t.d}</p><div class="two"><div><div class="hd"><h3>Інструкція</h3><span id="pt"></span></div><div class="prog"><i id="pb"></i></div>${t.i.map((x,n)=>`<label><input type="checkbox" id="c-${t.id}-${n}" data-n="${n}" ${(ticks[t.id]||[]).includes(n)?'checked':''}><span>${x}</span></label>`).join('')}</div><div class="col"><div><h3>Коли використовувати</h3>${li(t.w)}</div><div><h3>Приклади використання</h3>${li(t.e)}</div>${cs.length?`<div><h3>У комбінаціях</h3>${cs.map(c=>`<button class="lk" data-combo="${c[0]}">${c[1]}</button>`).join('')}</div>`:''}</div></div>`;
+  prog(t);
+  const k=T.indexOf(t),p=T[(k+T.length-1)%T.length],n=T[(k+1)%T.length];
+  $('prev').innerHTML=side(1)+`<span>${p.n}</span>`;$('prev').dataset.go=p.id;
+  $('next').innerHTML=`<span>${n.n}</span>`+side(0);$('next').dataset.go=n.id;
+  $('dlg').dataset.id=t.id;
+  if(!$('dlg').open){$('dlg').showModal();document.documentElement.style.overflow='hidden'}
+  $('body').scrollTop=0;
+}
+function shut(){if($('dlg').open)$('dlg').close()}
+function route(){
+  const h=location.hash.slice(1),t=by(h),c=C.find(c=>c[0]===h);
+  if(t){if(!$('dlg').open&&tab!=='kombinuvannia')show(t.g);card(t);return}
+  shut();
+  if(c){combo=c[0];show('kombinuvannia');mix()}else show(tabs.includes(h)?h:tab);
+}
+const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
+function toast(s){const e=$('toast');e.textContent=s;e.hidden=false;clearTimeout(timer);timer=setTimeout(()=>e.hidden=true,3200)}
+async function copy(){
+  const c=C.find(c=>c[0]===combo),s=c[1]+'\n\n'+c[2].map((s,k)=>{const t=by(s.id||s);return `${k+1}. ${s.n||t.n}\n${s.n?s.d:t.d}\n${t.i.map(x=>'☐ '+x).join('\n')}`}).join('\n\n');
+  try{await navigator.clipboard.writeText(s);toast('План скопійовано. Вставте його в нотатки або документ.')}catch(e){toast('Браузер не дозволив копіювання.')}
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button,#bird');if(!b)return;
+  if(b.dataset.go){if(!$('dlg').open)opener=b.dataset.go;go(b.dataset.go)}
+  else if(b.dataset.combo){
+    const inside=$('dlg').open;
+    if(!inside&&combo===b.dataset.combo&&matchMedia('(max-width:760px)').matches){combo='';mix();history.replaceState(null,'','#kombinuvannia');return}
+    go(b.dataset.combo);
+    const n=document.querySelector('.need[data-combo="'+b.dataset.combo+'"]');
+    setTimeout(()=>{const n=document.querySelector('.need[aria-expanded=true]');if(!n)return;if(!inside)n.focus({preventScroll:true});const r=n.getBoundingClientRect(),top=document.querySelector('.bar').offsetHeight;if(r.top<top||r.top>innerHeight*.7)scrollBy({top:r.top-top-8})},60);
+  }
+  else if(b.id.startsWith('t-')){go(b.id.slice(2));const y=document.querySelector('header').offsetHeight;if(scrollY>y)scrollTo({top:y})}
+  else if(b.id==='x')$('dlg').close();
+  else if(b.id==='copy')copy();
+  else if(b.id==='bird'){b.classList.add('fly');toast('Ви знайшли пташку! Допитливість — чудова риса для волонтерства.');setTimeout(()=>b.classList.remove('fly'),3600)}
+});
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+$('dlg').addEventListener('close',()=>{
+  document.documentElement.style.overflow='';tiles();
+  if(by(location.hash.slice(1)))location.hash=tab==='kombinuvannia'?(combo||tab):tab;
+  if(opener){const o=[...document.querySelectorAll('main [data-go="'+opener+'"]')].find(x=>x.offsetParent);o?.focus({preventScroll:true});opener=null}
+});
+$('body').addEventListener('change',e=>{
+  const t=by($('dlg').dataset.id),n=+e.target.dataset.n,s=new Set(ticks[t.id]);
+  e.target.checked?s.add(n):s.delete(n);ticks[t.id]=[...s];prog(t);
+  try{localStorage.setItem('vidbir-ticks',JSON.stringify(ticks))}catch(e){}
+});
+document.querySelector('.tabs').addEventListener('keydown',e=>{
+  const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;
+  const n=tabs[(tabs.indexOf(tab)+d+3)%3];go(n);$('t-'+n).focus();
+});
+addEventListener('hashchange',route);
+tiles();mix();show(tab);route();
+}
+</script>
+</body>
+</html>
